@@ -1,0 +1,14 @@
+{
+  "version": "2024-01-01",
+  "description": "SENTINEL risk classification rules. Highest applicable tier wins.",
+  "high": {
+    "booleanFlags": ["pep_status", "sanctions_screening_match", "adverse_media_flag"],
+    "countries": ["Russia", "Belarus", "Venezuela"]
+  },
+  "medium": {
+    "clientTypes": ["ENTITY"],
+    "countries": ["Brazil", "Turkey", "South Africa", "Mexico", "UAE", "China"],
+    "incomeThreshold": 500000,
+    "sourcesOfFunds": ["Inheritance", "Gift", "Other"]
+  }
+}

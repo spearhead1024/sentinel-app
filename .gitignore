@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+coverage
+*.tsbuildinfo
+
+# tsc -b composite-mode emissions for vite.config.ts
+/vite.config.js
+/vite.config.d.ts
+
+# stray empty files from accidental shell redirects
+/cls
+/git

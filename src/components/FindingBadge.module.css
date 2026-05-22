@@ -1,0 +1,23 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-weight: var(--fw-semi);
+  border-radius: var(--radius-sm);
+  padding: 2px 8px;
+  font-size: var(--fs-small);
+  line-height: 1.4;
+  white-space: nowrap;
+  gap: 4px;
+}
+
+.discrepancy {
+  background: rgba(155, 34, 38, 0.10);
+  color: var(--color-error);
+  border: 1px solid rgba(155, 34, 38, 0.35);
+}
+
+.incomplete {
+  background: rgba(224, 159, 62, 0.14);
+  color: #8a5a14;
+  border: 1px solid rgba(224, 159, 62, 0.45);
+}

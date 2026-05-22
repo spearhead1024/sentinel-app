@@ -1,0 +1,42 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--fw-semi);
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: var(--fs-label);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.sm {
+  padding: 2px 8px;
+  font-size: var(--fs-small);
+}
+
+.md {
+  padding: 4px 10px;
+  font-size: var(--fs-label);
+}
+
+.lg {
+  padding: 8px 16px;
+  font-size: var(--fs-h2);
+}
+
+.low {
+  background: rgba(45, 106, 79, 0.12);
+  color: var(--color-success);
+}
+
+.medium {
+  background: rgba(224, 159, 62, 0.18);
+  color: #8a5a14;
+}
+
+.high {
+  background: rgba(155, 34, 38, 0.12);
+  color: var(--color-error);
+}

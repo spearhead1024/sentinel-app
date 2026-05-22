@@ -1,0 +1,30 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding: var(--padding-page);
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.loading,
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+  padding: var(--padding-page);
+  text-align: center;
+}
+
+.error h1 {
+  color: var(--color-error);
+  font-size: var(--fs-h1);
+  margin-bottom: var(--gap-md);
+}
