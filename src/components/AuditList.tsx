@@ -223,25 +223,27 @@ function Row({
         )}
       </td>
       <td className={styles.findingsCell}>
-        {findings.discrepancy && (
-          <FindingBadge
-            kind="discrepancy"
-            title={`Stored ${findings.storedTier || 'none'} vs computed ${findings.computed.tier}`}
-          >
-            Discrepancy
-          </FindingBadge>
-        )}
-        {findings.incomplete.length > 0 && (
-          <FindingBadge
-            kind="incomplete"
-            title={findings.incomplete.map((i) => i.message).join(' · ')}
-          >
-            {findings.incomplete.length} incomplete
-          </FindingBadge>
-        )}
-        {!findings.discrepancy && findings.incomplete.length === 0 && (
-          <span className={styles.muted}>Clean</span>
-        )}
+        <div className={styles.findingsCellInner}>
+          {findings.discrepancy && (
+            <FindingBadge
+              kind="discrepancy"
+              title={`Stored ${findings.storedTier || 'none'} vs computed ${findings.computed.tier}`}
+            >
+              Discrepancy
+            </FindingBadge>
+          )}
+          {findings.incomplete.length > 0 && (
+            <FindingBadge
+              kind="incomplete"
+              title={findings.incomplete.map((i) => i.message).join(' · ')}
+            >
+              {findings.incomplete.length} incomplete
+            </FindingBadge>
+          )}
+          {!findings.discrepancy && findings.incomplete.length === 0 && (
+            <span className={styles.muted}>Clean</span>
+          )}
+        </div>
       </td>
     </tr>
   );
